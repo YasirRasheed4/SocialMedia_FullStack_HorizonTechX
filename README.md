@@ -10,6 +10,24 @@ Built for the Horizon TechX Full Stack Development Internship.
 - Likes and follow system
 - Explore and Following feeds
 
+## Screenshots
+
+**Sign in**
+
+![Sign in](screenshots/signin.png)
+
+**Feed**
+
+![Feed](screenshots/feed.png)
+
+**Profile**
+
+![Profile](screenshots/profile.png)
+
+**People**
+
+![People](screenshots/people.png)
+
 ## Tech stack
 HTML, CSS, JavaScript · Node.js, Express · SQLite (Node's built-in `node:sqlite`)
 
